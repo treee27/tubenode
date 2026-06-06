@@ -1,0 +1,15 @@
+node_modules/
+.env
+public/temp/*
+!public/temp/.gitkeep
+*.log
+dist/
+test-video.mp4
+test-thumb.jpg
+test-img.jpg
+real-test-img.jpg
+test-cloudinary.js
+test-cloudinary-real.js
+test-upload.js
+full-test.js
+create-dummy-files.js
